@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receita de Curau de Milho — Festa Junina</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      /* mesma regra usada nas outras páginas para pular ao conteúdo */
+      .skip-link {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background: #000;
+        color: #fff;
+        padding: 8px;
+        z-index: 100;
+        text-decoration: none;
+      }
+      .skip-link:focus {
+        top: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a href="#titulo-receita" class="skip-link">Ir direto para a receita</a>
+
+    <!-- Header principal -->
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="brand">
+          <a href="index.html" aria-label="Voltar para o início da página principal">
+            <h1>Festa Junina</h1>
+          </a>
+        </div>
+
+        <nav class="main-nav" role="navigation" aria-label="Menu de navegação principal da página de receita">
+          <ul>
+            <li><a href="index.html#inicio" aria-label="Ir para Início">Início</a></li>
+            <li><a href="index.html#historia" aria-label="Ir para História">História</a></li>
+            <li><a href="index.html#comidas" aria-label="Ir para Comidas">Comidas</a></li>
+            <li><a href="index.html#tradicoes" aria-label="Ir para Tradições">Tradições</a></li>
+            <li><a href="index.html#curiosidades" aria-label="Ir para Curiosidades">Curiosidades</a></li>
+            <li><a href="index.html#galeria" aria-label="Ir para Galeria">Galeria</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="bandeirinhas-decor" aria-hidden="true"></div>
+
+    <!-- Header da receita -->
+    <header class="recipe-header" role="banner">
+      <div class="container">
+        <a href="index.html" class="back-link" aria-label="Voltar ao início da página">← Voltar ao Início</a>
+      </div>
+    </header>
+
+    <main role="main" aria-labelledby="titulo-receita">
+      <div class="container">
+        <article
+          class="recipe-card"
+          role="region"
+          aria-labelledby="titulo-receita"
+          aria-describedby="descricao-receita"
+          tabindex="0"
+          autofocus
+        >
+          <h1 id="titulo-receita">Receita de Curau de Milho Verde</h1>
+
+          <p id="descricao-receita" class="recipe-intro">
+            Um creme de milho doce, suave e delicioso — simples e perfeito para a Festa Junina.
+          </p>
+
+          <figure class="recipe-image" tabindex="0" aria-hidden="false">
+            <img src="img/curau.jpg" alt="Curau de milho cremoso em travessa branca, polvilhado com canela." />
+          </figure>
+
+          <section class="recipe-info" role="region" aria-label="Informações sobre a receita" tabindex="0">
+            <div class="info-box">
+              <span class="info-label">🕒 Tempo</span>
+              <span class="info-value" id="tempo">40min</span>
+            </div>
+            <div class="info-box">
+              <span class="info-label">🌽 Rendimento</span>
+              <span class="info-value" id="rendimento">6 porções</span>
+            </div>
+            <div class="info-box">
+              <span class="info-label">⭐ Dificuldade</span>
+              <span class="info-value" id="dificuldade">Fácil</span>
+            </div>
+          </section>
+
+          <div class="recipe-columns">
+            <section class="recipe-ingredients" role="region" aria-labelledby="ingredientes-titulo" tabindex="0">
+              <h2 id="ingredientes-titulo">Ingredientes</h2>
+              <ul>
+                <li tabindex="0">4 espigas de milho verde grandes</li>
+                <li tabindex="0">1 e 1/2 xícara (chá) de leite</li>
+                <li tabindex="0">1 xícara (chá) de açúcar</li>
+                <li tabindex="0">1 colher (sopa) de manteiga</li>
+                <li tabindex="0">Canela em pó para polvilhar</li>
+              </ul>
+            </section>
+
+            <section class="recipe-instructions" role="region" aria-labelledby="modo-preparo-titulo" tabindex="0">
+              <h2 id="modo-preparo-titulo">Modo de Preparo</h2>
+              <ol>
+                <li tabindex="0">Corte os grãos das espigas com uma faca ou use uma raladeira.</li>
+                <li tabindex="0">Bata os grãos com o leite no liquidificador até ficar homogêneo.</li>
+                <li tabindex="0">Passe por uma peneira fina, descartando o bagaço.</li>
+                <li tabindex="0">Leve a mistura ao fogo médio com açúcar e manteiga, mexendo sempre até engrossar.</li>
+                <li tabindex="0">Despeje em potinhos ou travessa e polvilhe canela. Sirva morno ou gelado.</li>
+              </ol>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p>Viva São João! Que nunca falte alegria, música e comida boa!</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Receita de Bolo de Fubá — Festa Junina</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Fredoka+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .skip-link {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background: #000;
+        color: #fff;
+        padding: 8px;
+        z-index: 100;
+        text-decoration: none;
+      }
+      .skip-link:focus {
+        top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="#titulo-receita" class="skip-link">Ir direto para a receita</a>
+
+    <!-- Header principal -->
+    <header class="site-header" role="banner">
+      <div class="container">
+        <div class="brand">
+          <a href="index.html" aria-label="Voltar para o início da página principal">
+            <h1>Festa Junina</h1>
+          </a>
+        </div>
+        <nav class="main-nav" role="navigation" aria-label="Menu de navegação principal da página de receita">
+          <ul>
+            <li><a href="index.html#inicio" aria-label="Ver link Início da página principal">Início</a></li>
+            <li><a href="index.html#historia" aria-label="Ver link História da página principal">História</a></li>
+            <li><a href="index.html#comidas" aria-label="Ver link Comidas da página principal">Comidas</a></li>
+            <li><a href="index.html#tradicoes" aria-label="Ver link Tradições da página principal">Tradições</a></li>
+            <li><a href="index.html#curiosidades" aria-label="Ver link Curiosidades da página principal">Curiosidades</a></li>
+            <li><a href="index.html#galeria" aria-label="Ver link Galeria da página principal">Galeria</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="bandeirinhas-decor" aria-hidden="true"></div>
+
+    <!-- Header da receita -->
+    <header class="recipe-header" role="banner">
+      <div class="container">
+        <a href="index.html" class="back-link" aria-label="Voltar para a página principal">← Voltar ao Início</a>
+      </div>
+    </header>
+
+    <main role="main" aria-labelledby="titulo-receita">
+      <div class="container">
+        <article
+          class="recipe-card"
+          role="region"
+          aria-labelledby="titulo-receita"
+          aria-describedby="descricao-receita"
+          tabindex="0"
+          autofocus
+        >
+          <h1 id="titulo-receita">Receita de Bolo de Fubá Fofinho</h1>
+          <p id="descricao-receita" class="recipe-intro">
+            Um bolo de fubá com sabor de casa de vó, perfeito para acompanhar um café ou quentão na festa junina.
+          </p>
+
+          <figure class="recipe-image" tabindex="0">
+            <img src="img/fuba.jpg" alt="Fatia de bolo de fubá fofinho em um prato com guardanapo xadrez de festa junina." />
+          </figure>
+
+          <section class="recipe-info" role="region" aria-label="Informações sobre a receita" tabindex="0">
+            <div class="info-box">
+              <span class="info-label">🕒 Tempo</span>
+              <span class="info-value" id="tempo">50min</span>
+            </div>
+            <div class="info-box">
+              <span class="info-label">🍰 Rendimento</span>
+              <span class="info-value" id="rendimento">12 fatias</span>
+            </div>
+            <div class="info-box">
+              <span class="info-label">⭐ Dificuldade</span>
+              <span class="info-value" id="dificuldade">Fácil</span>
+            </div>
+          </section>
+
+          <div class="recipe-columns">
+            <section class="recipe-ingredients" role="region" aria-labelledby="ingredientes-titulo" tabindex="0">
+              <h2 id="ingredientes-titulo">Ingredientes</h2>
+              <ul>
+                <li tabindex="0">2 xícaras de açúcar</li>
+                <li tabindex="0">2 xícaras de fubá mimoso</li>
+                <li tabindex="0">2 xícaras de farinha de trigo</li>
+                <li tabindex="0">1 xícara de óleo</li>
+                <li tabindex="0">1 xícara de leite</li>
+                <li tabindex="0">4 ovos</li>
+                <li tabindex="0">1 colher (sopa) de fermento em pó</li>
+                <li tabindex="0">Erva-doce a gosto (opcional)</li>
+              </ul>
+            </section>
+
+            <section class="recipe-instructions" role="region" aria-labelledby="modo-preparo-titulo" tabindex="0">
+              <h2 id="modo-preparo-titulo">Modo de Preparo</h2>
+              <ol>
+                <li tabindex="0">Bata ovos, açúcar, óleo e leite até ficar homogêneo.</li>
+                <li tabindex="0">Adicione o fubá e a farinha, mexendo bem até misturar.</li>
+                <li tabindex="0">Se desejar, acrescente a erva-doce.</li>
+                <li tabindex="0">Por último, adicione o fermento e misture delicadamente.</li>
+                <li tabindex="0">Despeje a massa em forma untada e enfarinhada.</li>
+                <li tabindex="0">Asse em forno a 180°C por 35 a 40 minutos ou até dourar.</li>
+              </ol>
+            </section>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p>Viva São João! Que nunca falte alegria, música e comida boa!</p>
+      </div>
+    </footer>
+  </body>
+</html>
